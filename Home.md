@@ -1,2 +1,2 @@
-Welcome to the Paradigma- wiki!
-file:///home/user/Pictures/rsz_paradigma.png
+Welcome to the Paradigma- ![Paradigma](https://ibb.co/NYc9ymn)wiki!
+
